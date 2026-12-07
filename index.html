@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Юлия Мазалова — аппаратная и эстетическая косметология в Жуковском</title>
+<meta name="description" content="Студия аппаратной и эстетической косметологии Юлии Мазаловой в Жуковском: лазерная эпиляция, Slimspheres, уход за лицом, пилинги.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --emerald:#7A2B49; --emerald-2:#93425F; --sand:#F2BFCB; --sand-deep:#C8788F;
+  --beige:#FCEFF1; --white:#FFFFFF; --ink:#2E1A22; --muted:#7D6068;
+  --serif:'Playfair Display',Georgia,'Times New Roman',serif;
+  --sans:'Manrope','Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--sand-deep);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+.btn{display:inline-block;padding:17px 38px;background:var(--sand);color:var(--emerald);font-weight:600;font-size:.95rem;letter-spacing:.04em;text-decoration:none;border:1px solid var(--sand);transition:background .25s,color .25s}
+.btn:hover{background:transparent;color:var(--sand)}
+.btn.dark{background:var(--emerald);color:var(--white);border-color:var(--emerald)}
+.btn.dark:hover{background:transparent;color:var(--emerald)}
+
+/* Header */
+header{position:absolute;top:0;left:0;right:0;z-index:5;padding:26px 0;color:var(--white)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-family:var(--serif);font-size:1.35rem;text-decoration:none;font-style:italic}
+nav{display:flex;gap:30px;font-size:.92rem}
+nav a{text-decoration:none;opacity:.85}
+nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--sand)}
+
+/* Hero */
+.hero{background:var(--emerald);color:var(--white);display:grid;grid-template-columns:1.15fr .85fr;min-height:100vh}
+.hero-text{padding:170px 6vw 90px max(28px,calc((100vw - 1160px)/2 + 28px));display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(2.9rem,6.6vw,5.9rem);font-weight:400;margin-bottom:34px}
+.hero h1 em{font-style:italic;color:var(--sand)}
+.hero p{max-width:30em;font-size:1.15rem;font-weight:300;color:#F8DDE4;margin-bottom:46px}
+.hero-img{background:#93425F url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80') center/cover}
+
+/* About */
+.about{background:var(--beige);padding:130px 0}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:90px;align-items:center}
+.portrait{position:relative}
+.portrait::before{content:"";position:absolute;inset:26px -26px -26px 26px;border:1px solid var(--sand-deep)}
+.portrait img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--sand)}
+.about h2{margin-bottom:34px}
+.about p{font-size:1.3rem;font-family:var(--serif);line-height:1.6;color:var(--emerald)}
+.about .sig{margin-top:30px;font-size:.95rem;color:var(--muted)}
+
+/* Services */
+.services{padding:130px 0;background:var(--white)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:64px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{position:relative;min-height:440px;color:var(--white);display:flex;flex-direction:column;justify-content:flex-end;padding:30px;background-color:var(--emerald-2);background-size:cover;background-position:center;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:rgba(122,43,73,.55)}
+.card>*{position:relative}
+.card h3{font-size:1.65rem;margin-bottom:14px}
+.card .price{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--sand);padding-top:14px;border-top:1px solid rgba(242,191,203,.55)}
+.c1{background-image:url('https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=800&q=80')}
+.c2{background-image:url('https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=800&q=80')}
+.c3{background-image:url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80')}
+.c4{background-image:url('https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=80')}
+
+/* Price list */
+.prices{background:var(--sand);padding:130px 0}
+.prices h2{color:var(--emerald);margin-bottom:56px}
+.table-box{background:var(--white);padding:18px 44px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:520px}
+th{font-weight:500;text-align:left;font-size:.9rem;color:var(--muted);padding:22px 0 16px;border-bottom:2px solid var(--emerald)}
+th:last-child,td:last-child{text-align:right}
+td{padding:24px 0;border-bottom:1px solid #F1D9DF;vertical-align:baseline}
+tr:last-child td{border-bottom:0}
+td:first-child{font-family:var(--serif);font-size:1.4rem;color:var(--emerald)}
+td:nth-child(2){color:var(--muted);font-size:.98rem;padding:24px 20px}
+td:last-child{font-family:var(--serif);font-size:1.3rem;white-space:nowrap}
+.note{margin-top:22px;font-size:.9rem;color:var(--emerald)}
+
+/* Reviews */
+.reviews{background:var(--emerald);color:var(--white);padding:130px 0}
+.reviews h2{margin-bottom:64px}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:56px}
+.rev{border-top:1px solid var(--sand-deep);padding-top:28px}
+.rev blockquote{font-family:var(--serif);font-size:1.25rem;line-height:1.55;font-style:italic;margin-bottom:26px;color:#FFF3F5}
+.rev cite{font-style:normal;font-weight:600;color:var(--sand)}
+.stars{color:var(--sand);letter-spacing:4px;margin-bottom:16px;font-size:.95rem}
+
+/* Contact */
+.contact{background:var(--beige);padding:130px 0}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.contact h2{margin-bottom:30px}
+.addr{font-family:var(--serif);font-size:1.7rem;color:var(--emerald);margin-bottom:38px;line-height:1.35}
+.contact-img{aspect-ratio:5/4;background:var(--sand) url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80') center/cover}
+footer{background:var(--emerald);color:#EBC3CE;text-align:center;padding:34px 20px;font-size:.88rem}
+
+@media (max-width:980px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .rev-grid{grid-template-columns:1fr;gap:44px}
+  .about .wrap,.contact .wrap{grid-template-columns:1fr;gap:70px}
+  .portrait{max-width:440px}
+}
+@media (max-width:720px){
+  body{font-size:16px}
+  nav{display:none}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-text{padding:130px 24px 64px}
+  .hero-img{min-height:340px}
+  .wrap{padding:0 22px}
+  .about,.services,.prices,.reviews,.contact{padding:84px 0}
+  .cards{grid-template-columns:1fr}
+  .card{min-height:320px}
+  .table-box{padding:8px 22px}
+  .portrait::before{inset:16px -12px -16px 12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">Юлия Мазалова</a>
+    <nav>
+      <a href="#about">О специалисте</a>
+      <a href="#services">Услуги</a>
+      <a href="#prices">Прайс</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Эстетическая и&nbsp;<em>аппаратная</em> косметология</h1>
+    <p>Подарите себе роскошь быть неотразимой. Современные технологии и искренняя забота</p>
+    <div><a class="btn" href="#contact">Записаться</a></div>
+  </div>
+  <div class="hero-img" role="img" aria-label="Уход за кожей лица"></div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="portrait">
+      <!-- ЗАМЕНИТЕ src на ссылку или путь к фото Юлии -->
+      <img src="julia.jpg" alt="Юлия Мазалова, косметолог" width="640" height="800">
+    </div>
+    <div>
+      <h2>О специалисте</h2>
+      <p>Юлия Мазалова — специалист по аппаратной и эстетической косметологии. Индивидуальный подход и современное оборудование.</p>
+      <div class="sig">Жуковский</div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head"><h2>Услуги</h2></div>
+    <div class="cards">
+      <article class="card c1"><h3>Лазерная эпиляция</h3><div class="price">от 700 ₽</div></article>
+      <article class="card c2"><h3>Коррекция фигуры Slimspheres</h3><div class="price">от 4 500 ₽</div></article>
+      <article class="card c3"><h3>Уход за кожей лица</h3><div class="price">от 1 700 ₽</div></article>
+      <article class="card c4"><h3>Пилинги</h3><div class="price">от 2 000 ₽</div></article>
+    </div>
+  </div>
+</section>
+
+<section class="prices" id="prices">
+  <div class="wrap">
+    <h2>Прайс-лист</h2>
+    <div class="table-box">
+      <table>
+        <thead><tr><th>Процедура</th><th>Направление</th><th>Стоимость</th></tr></thead>
+        <tbody>
+          <!-- Добавляйте строки из вашего прайса: <tr><td>…</td><td>…</td><td>…</td></tr> -->
+          <tr><td>Лазерная эпиляция</td><td>Аппаратная косметология</td><td>от 700 ₽</td></tr>
+          <tr><td>Коррекция фигуры Slimspheres</td><td>Коррекция фигуры</td><td>от 4 500 ₽</td></tr>
+          <tr><td>Уход за кожей лица</td><td>Эстетическая косметология</td><td>от 1 700 ₽</td></tr>
+          <tr><td>Пилинги</td><td>Эстетическая косметология</td><td>от 2 000 ₽</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Точную стоимость и подбор процедуры уточняйте при записи.</p>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2>Отзывы</h2>
+    <div class="rev-grid">
+      <!-- ЗАМЕНИТЕ тексты на реальные отзывы клиенток -->
+      <figure class="rev">
+        <div class="stars" aria-label="5 из 5">★★★★★</div>
+        <blockquote>«Здесь вставьте настоящий отзыв Ирины.»</blockquote>
+        <cite>Ирина</cite>
+      </figure>
+      <figure class="rev">
+        <div class="stars" aria-label="5 из 5">★★★★★</div>
+        <blockquote>«Здесь вставьте настоящий отзыв Екатерины.»</blockquote>
+        <cite>Екатерина</cite>
+      </figure>
+      <figure class="rev">
+        <div class="stars" aria-label="5 из 5">★★★★★</div>
+        <blockquote>«Здесь вставьте настоящий отзыв Кристины.»</blockquote>
+        <cite>Кристина</cite>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Ждём вас в студии</h2>
+      <p class="addr">Жуковский,<br>ул. Солнечная, 6</p>
+      <!-- ЗАМЕНИТЕ # на ссылку онлайн-записи -->
+      <a class="btn dark" href="#" target="_blank" rel="noopener">Онлайн-запись</a>
+    </div>
+    <div class="contact-img" role="img" aria-label="Интерьер студии"></div>
+  </div>
+</section>
+
+<footer>© Юлия Мазалова, студия косметологии · Жуковский</footer>
+
+</body>
+</html>
